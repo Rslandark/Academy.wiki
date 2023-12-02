@@ -125,9 +125,10 @@
 
 مع قيام المزيد من الصناعات باستكشاف تطبيقاتها المحتملة. ومع استمرار تطور التكنولوجيا ونضجها، يمكننا أن نتوقع رؤية اعتماد واسع النطاق وحالات استخدام مبتكرة
 
-![pngwing com](https://github.com/Rslandark/Academy/assets/147310164/57e5c755-d232-4c3f-9501-df4cec35a17e)
 
 
+
+![pngwing com (1)](https://github.com/Rslandark/Academy/assets/147310164/c25be66e-2ce8-4365-a7f7-0d9665be2e5a)
 
 
 
